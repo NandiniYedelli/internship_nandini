@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teen Tech Workshop 2026 - Transform Your Future</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+        
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        
+        .pulse-dot {
+            animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: .5;
+            }
+        }
+        
+        .sticky-nav {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.95);
+        }
+        
+        .scroll-indicator {
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    
+    <!-- Announcement Bar -->
+    <div class="bg-gradient-to-r from-purple-600 to-indigo-600 text-white py-2 text-center text-sm">
+        <div class="flex items-center justify-center gap-2">
+            <span class="pulse-dot inline-block w-2 h-2 bg-green-400 rounded-full"></span>
+            <span><strong>Limited Seats!</strong> Only 47 spots left for January 2026 batch | Early Bird: ₹999 (Save 50%)</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="sticky-nav shadow-md">
+        <div class="max-w-7xl mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 bg-gradient-to-br from-purple-600 to-indigo-600 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-code text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-xl gradient-text">Digital Entrepreneur</h3>
+                        <p class="text-xs text-gray-600">Empowering Young Minds</p>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#packages" class="text-gray-700 hover:text-purple-600 font-medium">Packages</a>
+                    <a href="#curriculum" class="text-gray-700 hover:text-purple-600 font-medium">Curriculum</a>
+                    <a href="#mentors" class="text-gray-700 hover:text-purple-600 font-medium">Mentors</a>
+                    <a href="#testimonials" class="text-gray-700 hover:text-purple-600 font-medium">Success Stories</a>
+                    <a href="#faq" class="text-gray-700 hover:text-purple-600 font-medium">FAQ</a>
+                    <button onclick="scrollToRegister()" class="bg-gradient-to-r from-purple-600 to-indigo-600 text-white px-6 py-2 rounded-full font-semibold hover:shadow-lg transition-all">
+                        Register Now
+                    </button>
+                </div>
+                <button class="md:hidden text-gray-700">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white py-20 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-10 left-10 w-72 h-72 bg-white rounded-full blur-3xl"></div>
+            <div class="absolute bottom-10 right-10 w-96 h-96 bg-white rounded-full blur-3xl"></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 relative z-10">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="inline-block bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full mb-6">
+                        <span class="text-sm font-semibold">🎓 Batch Starting: Jan 30, 2026</span>
+                    </div>
+                    <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+                        Transform Your Future with <span class="text-yellow-300">Industry-Ready Skills</span>
+                    </h1>
+                    <p class="text-xl mb-8 text-gray-100">
+                        Learn from industry experts through live interactive workshops. Build real projects. Get certified. Launch your tech career.
+                    </p>
+                    <div class="flex flex-wrap gap-4 mb-8">
+                        <div class="bg-white/20 backdrop-blur-sm px-4 py-3 rounded-lg">
+                            <div class="text-2xl font-bold">500+</div>
+                            <div class="text-sm">Students Trained</div>
+                        </div>
+                        <div class="bg-white/20 backdrop-blur-sm px-4 py-3 rounded-lg">
+                            <div class="text-2xl font-bold">4.8/5</div>
+                            <div class="text-sm">Average Rating</div>
+                        </div>
+                        <div class="bg-white/20 backdrop-blur-sm px-4 py-3 rounded-lg">
+                            <div class="text-2xl font-bold">95%</div>
+                            <div class="text-sm">Completion Rate</div>
+                        </div>
+                    </div>
+                    <button onclick="scrollToRegister()" class="bg-white text-purple-600 px-8 py-4 rounded-full font-bold text-lg hover:shadow-2xl transition-all transform hover:scale-105">
+                        Start Your Journey - ₹999 Only
+                        <i class="fas fa-arrow-right ml-2"></i>
+                    </button>
+                </div>
+                <div class="hidden md:block">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600" alt="Students Learning" class="rounded-2xl shadow-2xl">
+                        <div class="absolute -bottom-6 -left-6 bg-white text-purple-600 p-6 rounded-xl shadow-xl">
+                            <div class="text-3xl font-bold">₹999</div>
+                            <div class="text-sm">Early Bird Price</div>
+                            <div class="text-xs text-gray-500 line-through">Regular: ₹1,999</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-12 scroll-indicator">
+            <i class="fas fa-chevron-down text-3xl text-white/60"></i>
+        </div>
+    </section>
+
+    <!-- Trust Indicators -->
+    <section class="py-12 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 items-center justify-items-center opacity-60">
+                <div class="text-center">
+                    <i class="fab fa-google text-4xl text-gray-600 mb-2"></i>
+                    <p class="text-sm">Google Partner</p>
+                </div>
+                <div class="text-center">
+                    <i class="fab fa-microsoft text-4xl text-gray-600 mb-2"></i>
+                    <p class="text-sm">Microsoft Certified</p>
+                </div>
+                <div class="text-center">
+                    <i class="fab fa-aws text-4xl text-gray-600 mb-2"></i>
+                    <p class="text-sm">AWS Trained</p>
+                </div>
+                <div class="text-center">
+                    <i class="fas fa-certificate text-4xl text-gray-600 mb-2"></i>
+                    <p class="text-sm">ISO Certified</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What's Included -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 gradient-text">What You Get When You Register</h2>
+                <p class="text-gray-600 text-lg">Everything you need to succeed in your tech journey</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover border-t-4 border-purple-600">
+                    <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-video text-purple-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Live Interactive Sessions</h3>
+                    <p class="text-gray-600 mb-4">Join real-time classes with expert instructors. Ask questions, participate in discussions, and learn alongside peers.</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>10+ Live Sessions</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Q&A in Every Class</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Screen Sharing Support</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover border-t-4 border-indigo-600">
+                    <div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-laptop-code text-indigo-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Real-World Projects</h3>
+                    <p class="text-gray-600 mb-4">Build 5+ industry-standard projects that you can showcase in your portfolio and impress recruiters.</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Portfolio-Ready Projects</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Code Reviews Included</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>GitHub Repositories</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover border-t-4 border-pink-600">
+                    <div class="w-16 h-16 bg-pink-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-certificate text-pink-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Verified Certificate</h3>
+                    <p class="text-gray-600 mb-4">Receive an industry-recognized certificate to boost your resume and LinkedIn profile.</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Digital Certificate</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>LinkedIn Shareable</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Lifetime Validity</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover border-t-4 border-yellow-600">
+                    <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-play-circle text-yellow-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Lifetime Recording Access</h3>
+                    <p class="text-gray-600 mb-4">Never miss a concept. Rewatch sessions anytime for revision and deeper understanding.</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>HD Quality Videos</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Mobile App Access</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Download Option</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover border-t-4 border-green-600">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-users text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Community Support</h3>
+                    <p class="text-gray-600 mb-4">Join our exclusive Discord community of 500+ learners and mentors for continuous support.</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>24/7 Doubt Solving</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Peer Networking</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Weekly Meetups</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg card-hover border-t-4 border-blue-600">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-briefcase text-blue-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Career Guidance</h3>
+                    <p class="text-gray-600 mb-4">Get expert advice on career paths, interview prep, resume building, and job opportunities.</p>
+                    <ul class="space-y-2 text-sm text-gray-600">
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Resume Review</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Mock Interviews</li>
+                        <li><i class="fas fa-check text-green-500 mr-2"></i>Job Referrals</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 gradient-text">Choose Your Package</h2>
+                <p class="text-gray-600 text-lg">Flexible options to match your learning goals and budget</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Basic Package -->
+                <div class="bg-white border-2 border-gray-200 rounded-2xl p-8 hover:shadow-2xl transition-all">
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-bold mb-2">Basic</h3>
+                        <p class="text-gray-600">Perfect for beginners</p>
+                    </div>
+                    <div class="text-center mb-6">
+                        <div class="text-5xl font-bold gradient-text">₹999</div>
+                        <div class="text-sm text-gray-500 line-through">₹1,999</div>
+                        <div class="text-green-600 font-semibold">Save 50%</div>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span>3 Live Interactive Sessions</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span>1 Real-World Project</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span>Certificate of Completion</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span>30 Days Recording Access</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span>Community Access</span>
+                        </li>
+                    </ul>
+                    <button onclick="selectPackage('Basic')" class="w-full bg-gray-200 text-gray-800 py-3 rounded-full font-semibold hover:bg-gray-300 transition-all">
+                        Get Started
+                    </button>
+                </div>
+
+                <!-- Standard Package - Most Popular -->
+                <div class="bg-gradient-to-br from-purple-600 to-indigo-600 text-white rounded-2xl p-8 transform scale-105 shadow-2xl relative">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-yellow-400 text-purple-900 px-4 py-1 rounded-full text-sm font-bold">
+                        MOST POPULAR
+                    </div>
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-bold mb-2">Standard</h3>
+                        <p class="text-purple-100">Comprehensive learning</p>
+                    </div>
+                    <div class="text-center mb-6">
+                        <div class="text-5xl font-bold">₹2,499</div>
+                        <div class="text-sm text-purple-200 line-through">₹4,999</div>
+                        <div class="text-yellow-300 font-semibold">Save 50%</div>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-yellow-300 mt-1 mr-3"></i>
+                            <span>6 Live Interactive Sessions</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-yellow-300 mt-1 mr-3"></i>
+                            <span>3 Industry Projects</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-yellow-300 mt-1 mr-3"></i>
+                            <span>Verified Certificate</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-yellow-300 mt-1 mr-3"></i>
+                            <span><strong>Lifetime Recording Access</strong></span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-yellow-300 mt-1 mr-3"></i>
+                            <span>Priority Community Access</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-yellow-300 mt-1 mr-3"></i>
+                            <span><strong>1 Month Doubt Support</strong></span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-yellow-300 mt-1 mr-3"></i>
+                            <span>Resource Materials (PDFs, Code)</span>
+                        </li>
+                    </ul>
+                    <button onclick="selectPackage('Standard')" class="w-full bg-white text-purple-600 py-3 rounded-full font-semibold hover:bg-yellow-400 hover:text-purple-900 transition-all">
+                        Choose Standard
+                    </button>
+                </div>
+
+                <!-- Premium Package -->
+                <div class="bg-white border-2 border-purple-300 rounded-2xl p-8 hover:shadow-2xl transition-all">
+                    <div class="text-center mb-6">
+                        <h3 class="text-2xl font-bold mb-2">Premium</h3>
+                        <p class="text-gray-600">For serious learners</p>
+                    </div>
+                    <div class="text-center mb-6">
+                        <div class="text-5xl font-bold gradient-text">₹4,999</div>
+                        <div class="text-sm text-gray-500 line-through">₹9,999</div>
+                        <div class="text-green-600 font-semibold">Save 50%</div>
+                    </div>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span><strong>10 Live Sessions</strong></span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span><strong>5 Industry Projects</strong></span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span>Premium Certificate</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span><strong>Lifetime All Access</strong></span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span><strong>3 Months Mentorship</strong></span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span><strong>1-on-1 Career Guidance</strong></span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span>Internship Referrals</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-green-500 mt-1 mr-3"></i>
+                            <span>Resume Review & Mock Interviews</span>
+                        </li>
+                    </ul>
+                    <button onclick="selectPackage('Premium')" class="w-full bg-gradient-to-r from-purple-600 to-indigo-600 text-white py-3 rounded-full font-semibold hover:shadow-lg transition-all">
+                        Go Premium
+                    </button>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center bg-yellow-50 border-2 border-yellow-200 rounded-xl p-6">
+                <h4 class="font-bold text-xl mb-2">🎁 Limited Time Offer!</h4>
+                <p class="text-gray-700">Register before Jan 15, 2026 and get:</p>
+                <div class="flex flex-wrap justify-center gap-4 mt-4">
+                    <span class="bg-white px-4 py-2 rounded-full text-sm font-semibold">Free Bonus Course (₹999 value)</span>
+                    <span class="bg-white px-4 py-2 rounded-full text-sm font-semibold">LinkedIn Profile Review</span>
+                    <span class="bg-white px-4 py-2 rounded-full text-sm font-semibold">Exclusive Webinar Access</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curriculum Preview -->
+    <section id="curriculum" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 gradient-text">What You'll Learn</h2>
+                <p class="text-gray-600 text-lg">Industry-relevant curriculum designed by experts</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-2xl p-8 shadow-lg">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center">
+                            <span class="font-bold text-purple-600">01</span>
+                        </div>
+                        <h3 class="text-2xl font-bold">Foundation Week</h3>
+                    </div>
+                    <ul class="space-y-3 text-gray-600">
+                        <li><i class="fas fa-chevron-right text-pink-600 mr-2"></i>Modern Framework (React/Vue)</li>
+                        <li><i class="fas fa-chevron-right text-pink-600 mr-2"></i>Backend Integration</li>
+                        <li><i class="fas fa-chevron-right text-pink-600 mr-2"></i>Database Fundamentals</li>
+                        <li><i class="fas fa-chevron-right text-pink-600 mr-2"></i>Project: Full-Stack Application</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-8 shadow-lg">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center">
+                            <span class="font-bold text-green-600">04</span>
+                        </div>
+                        <h3 class="text-2xl font-bold">Career & Deployment</h3>
+                    </div>
+                    <ul class="space-y-3 text-gray-600">
+                        <li><i class="fas fa-chevron-right text-green-600 mr-2"></i>Portfolio Building Best Practices</li>
+                        <li><i class="fas fa-chevron-right text-green-600 mr-2"></i>GitHub & Version Control</li>
+                        <li><i class="fas fa-chevron-right text-green-600 mr-2"></i>Deployment on Cloud Platforms</li>
+                        <li><i class="fas fa-chevron-right text-green-600 mr-2"></i>Final Project: Capstone Presentation</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mentors Section -->
+    <section id="mentors" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 gradient-text">Learn From Industry Experts</h2>
+                <p class="text-gray-600 text-lg">World-class mentors with millions of followers</p>
+            </div>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="text-center card-hover bg-gray-50 rounded-2xl p-6">
+                    <div class="relative inline-block mb-4">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&h=200&fit=crop" alt="Mentor" class="w-32 h-32 rounded-full mx-auto object-cover border-4 border-purple-600">
+                        <div class="absolute -bottom-2 -right-2 bg-blue-500 text-white w-8 h-8 rounded-full flex items-center justify-center">
+                            <i class="fab fa-linkedin-in"></i>
+                        </div>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">Gaurav Chaudhary</h3>
+                    <p class="text-purple-600 font-semibold mb-2">Tech YouTube Legend</p>
+                    <p class="text-sm text-gray-600 mb-4">Expert in gadget reviews and tech education with 25M+ subscribers</p>
+                    <div class="text-xs text-gray-500">
+                        <i class="fas fa-users mr-1"></i>25M+ Followers
+                    </div>
+                </div>
+                
+                <div class="text-center card-hover bg-gray-50 rounded-2xl p-6">
+                    <div class="relative inline-block mb-4">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200&h=200&fit=crop" alt="Mentor" class="w-32 h-32 rounded-full mx-auto object-cover border-4 border-indigo-600">
+                        <div class="absolute -bottom-2 -right-2 bg-blue-500 text-white w-8 h-8 rounded-full flex items-center justify-center">
+                            <i class="fab fa-linkedin-in"></i>
+                        </div>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">Shlok Srivastava</h3>
+                    <p class="text-indigo-600 font-semibold mb-2">Creative Tech Creator</p>
+                    <p class="text-sm text-gray-600 mb-4">Entertaining smartphone reviews with unique content style</p>
+                    <div class="text-xs text-gray-500">
+                        <i class="fas fa-users mr-1"></i>5M+ Followers
+                    </div>
+                </div>
+                
+                <div class="text-center card-hover bg-gray-50 rounded-2xl p-6">
+                    <div class="relative inline-block mb-4">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200&h=200&fit=crop" alt="Mentor" class="w-32 h-32 rounded-full mx-auto object-cover border-4 border-pink-600">
+                        <div class="absolute -bottom-2 -right-2 bg-blue-500 text-white w-8 h-8 rounded-full flex items-center justify-center">
+                            <i class="fab fa-linkedin-in"></i>
+                        </div>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">Hitesh Choudhary</h3>
+                    <p class="text-pink-600 font-semibold mb-2">Tech Educator</p>
+                    <p class="text-sm text-gray-600 mb-4">Popular coding educator with comprehensive programming tutorials</p>
+                    <div class="text-xs text-gray-500">
+                        <i class="fas fa-users mr-1"></i>3M+ Followers
+                    </div>
+                </div>
+                
+                <div class="text-center card-hover bg-gray-50 rounded-2xl p-6">
+                    <div class="relative inline-block mb-4">
+                        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=200&h=200&fit=crop" alt="Mentor" class="w-32 h-32 rounded-full mx-auto object-cover border-4 border-green-600">
+                        <div class="absolute -bottom-2 -right-2 bg-blue-500 text-white w-8 h-8 rounded-full flex items-center justify-center">
+                            <i class="fab fa-linkedin-in"></i>
+                        </div>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">Ishan Sharma</h3>
+                    <p class="text-green-600 font-semibold mb-2">AI & Business Expert</p>
+                    <p class="text-sm text-gray-600 mb-4">Creates content on AI, upskilling and tech career growth</p>
+                    <div class="text-xs text-gray-500">
+                        <i class="fas fa-users mr-1"></i>2M+ Followers
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories -->
+    <section id="testimonials" class="py-20 bg-gradient-to-br from-purple-50 to-indigo-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 gradient-text">Success Stories</h2>
+                <p class="text-gray-600 text-lg">Hear from students who transformed their careers</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl p-8 shadow-lg">
+                    <div class="flex items-center gap-4 mb-6">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Student" class="w-16 h-16 rounded-full">
+                        <div>
+                            <h4 class="font-bold">Sarah K</h4>
+                            <p class="text-sm text-gray-600">Online Store Owner</p>
+                            <div class="text-yellow-400 text-sm">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"This bootcamp transformed my journey. I launched my business within a week and gained real confidence. The mentors were incredibly supportive and the projects were practical."</p>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-8 shadow-lg">
+                    <div class="flex items-center gap-4 mb-6">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Student" class="w-16 h-16 rounded-full">
+                        <div>
+                            <h4 class="font-bold">James P</h4>
+                            <p class="text-sm text-gray-600">Digital Marketer</p>
+                            <div class="text-yellow-400 text-sm">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"From idea to income — the mentorship and hands-on projects made everything practical and achievable. I got my first freelance client within 2 weeks of completing the course!"</p>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-8 shadow-lg">
+                    <div class="flex items-center gap-4 mb-6">
+                        <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Student" class="w-16 h-16 rounded-full">
+                        <div>
+                            <h4 class="font-bold">Rahul M</h4>
+                            <p class="text-sm text-gray-600">Startup Founder</p>
+                            <div class="text-yellow-400 text-sm">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"Clear roadmap, expert guidance and real-world insights helped me scale my startup faster. The network I built here is invaluable. Highly recommend to serious entrepreneurs!"</p>
+                </div>
+            </div>
+            
+            <div class="mt-12 bg-white rounded-2xl p-8 shadow-lg">
+                <div class="grid md:grid-cols-4 gap-8 text-center">
+                    <div>
+                        <div class="text-4xl font-bold gradient-text mb-2">95%</div>
+                        <div class="text-gray-600">Completion Rate</div>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-bold gradient-text mb-2">500+</div>
+                        <div class="text-gray-600">Alumni Network</div>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-bold gradient-text mb-2">4.8/5</div>
+                        <div class="text-gray-600">Average Rating</div>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-bold gradient-text mb-2">85%</div>
+                        <div class="text-gray-600">Job Placement</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 gradient-text">Frequently Asked Questions</h2>
+                <p class="text-gray-600 text-lg">Got questions? We've got answers!</p>
+            </div>
+            <div class="space-y-4">
+                <details class="bg-gray-50 rounded-xl p-6 cursor-pointer hover:bg-gray-100 transition-all">
+                    <summary class="font-bold text-lg">What are the prerequisites for this workshop?</summary>
+                    <p class="mt-4 text-gray-600">No prior coding experience required! This workshop is designed for complete beginners. All you need is a laptop, internet connection, and enthusiasm to learn.</p>
+                </details>
+                
+                <details class="bg-gray-50 rounded-xl p-6 cursor-pointer hover:bg-gray-100 transition-all">
+                    <summary class="font-bold text-lg">What is your refund policy?</summary>
+                    <p class="mt-4 text-gray-600">We offer a 7-day money-back guarantee. If you're not satisfied within the first week, we'll refund 100% of your payment, no questions asked.</p>
+                </details>
+                
+                <details class="bg-gray-50 rounded-xl p-6 cursor-pointer hover:bg-gray-100 transition-all">
+                    <summary class="font-bold text-lg">How long will I have access to the recordings?</summary>
+                    <p class="mt-4 text-gray-600">Standard and Premium packages include lifetime access to all recordings. Basic package includes 30 days access. You can rewatch sessions anytime!</p>
+                </details>
+                
+                <details class="bg-gray-50 rounded-xl p-6 cursor-pointer hover:bg-gray-100 transition-all">
+                    <summary class="font-bold text-lg">What if I miss a live session?</summary>
+                    <p class="mt-4 text-gray-600">Don't worry! All sessions are recorded and available within 24 hours. You can watch them at your convenience and ask doubts in the community forum.</p>
+                </details>
+                
+                <details class="bg-gray-50 rounded-xl p-6 cursor-pointer hover:bg-gray-100 transition-all">
+                    <summary class="font-bold text-lg">Is the certificate recognized by employers?</summary>
+                    <p class="mt-4 text-gray-600">Yes! Our certificate is verified and can be shared on LinkedIn. Many of our alumni have used it to get internships and jobs at top companies.</p>
+                </details>
+                
+                <details class="bg-gray-50 rounded-xl p-6 cursor-pointer hover:bg-gray-100 transition-all">
+                    <summary class="font-bold text-lg">What technical requirements do I need?</summary>
+                    <p class="mt-4 text-gray-600">Any laptop (Windows/Mac/Linux) with 4GB RAM, stable internet connection (minimum 2 Mbps), and a web browser. We'll guide you through all software installations.</p>
+                </details>
+                
+                <details class="bg-gray-50 rounded-xl p-6 cursor-pointer hover:bg-gray-100 transition-all">
+                    <summary class="font-bold text-lg">Can I switch between packages later?</summary>
+                    <p class="mt-4 text-gray-600">Yes! You can upgrade to a higher package anytime by paying the difference. Downgrading is possible within the first 3 days of purchase.</p>
+                </details>
+                
+                <details class="bg-gray-50 rounded-xl p-6 cursor-pointer hover:bg-gray-100 transition-all">
+                    <summary class="font-bold text-lg">Do you offer EMI options?</summary>
+                    <p class="mt-4 text-gray-600">Yes! For Standard and Premium packages, we offer flexible EMI options through our payment partners. Choose 3, 6, or 12-month plans at checkout.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section id="register" class="py-20 gradient-bg text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-10 left-10 w-72 h-72 bg-white rounded-full blur-3xl"></div>
+            <div class="absolute bottom-10 right-10 w-96 h-96 bg-white rounded-full blur-3xl"></div>
+        </div>
+        <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">Ready to Transform Your Future?</h2>
+            <p class="text-xl mb-8 text-gray-100">Join 500+ students who have already started their tech journey</p>
+            
+            <div class="bg-white/20 backdrop-blur-sm rounded-2xl p-8 mb-8">
+                <div class="grid md:grid-cols-3 gap-6 mb-6">
+                    <div>
+                        <i class="fas fa-calendar text-3xl mb-2"></i>
+                        <div class="font-bold text-lg">Starts Jan 30, 2026</div>
+                        <div class="text-sm text-gray-200">Don't miss out!</div>
+                    </div>
+                    <div>
+                        <i class="fas fa-users text-3xl mb-2"></i>
+                        <div class="font-bold text-lg">47 Spots Left</div>
+                        <div class="text-sm text-gray-200">Limited seats</div>
+                    </div>
+                    <div>
+                        <i class="fas fa-tag text-3xl mb-2"></i>
+                        <div class="font-bold text-lg">50% OFF Today</div>
+                        <div class="text-sm text-gray-200">Early bird pricing</div>
+                    </div>
+                </div>
+                
+                <div class="space-y-4">
+                    <a href="https://creatorapp.zohopublic.in/s13723936/event-registration/form-perma/Student_Intern_Registration_Form/xTHaSKuH0z7guwNtOJk7AnT76GqVsvyE9rONwSZvdrsjXNHwm4aKp8HntwJGPYXa90yC4E7YFFwVb2YkpU1mAJydXQa5HDraz4pE" target="_blank" class="inline-block bg-white text-purple-600 px-12 py-4 rounded-full font-bold text-xl hover:shadow-2xl transition-all transform hover:scale-105">
+                        Register Now - ₹999 Only
+                        <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                    <div class="text-sm text-gray-200">
+                        <i class="fas fa-lock mr-2"></i>Secure payment • 7-day money-back guarantee
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flex flex-wrap justify-center gap-4 text-sm">
+                <div class="flex items-center gap-2">
+                    <i class="fas fa-check-circle text-green-400"></i>
+                    <span>No hidden charges</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <i class="fas fa-check-circle text-green-400"></i>
+                    <span>Instant access</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <i class="fas fa-check-circle text-green-400"></i>
+                    <span>Cancel anytime</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Franchise Opportunity -->
+    <section class="py-20 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold mb-6">Become a Franchise Partner</h2>
+                    <p class="text-gray-300 mb-8">Start your own education business with our proven model. Low investment, high returns, and complete support.</p>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-green-400 mt-1"></i>
+                            <div>
+                                <div class="font-semibold">Complete Training Provided</div>
+                                <div class="text-sm text-gray-400">We'll teach you everything to run successful workshops</div>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-green-400 mt-1"></i>
+                            <div>
+                                <div class="font-semibold">Marketing Support</div>
+                                <div class="text-sm text-gray-400">Ready-made materials and campaigns</div>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-green-400 mt-1"></i>
+                            <div>
+                                <div class="font-semibold">Technology Platform</div>
+                                <div class="text-sm text-gray-400">Access to our complete education management system</div>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-check-circle text-green-400 mt-1"></i>
+                            <div>
+                                <div class="font-semibold">Revenue Sharing 70-30</div>
+                                <div class="text-sm text-gray-400">Keep 70% of all revenue you generate</div>
+                            </div>
+                        </li>
+                    </ul>
+                    <button class="bg-yellow-400 text-gray-900 px-8 py-3 rounded-full font-bold hover:bg-yellow-300 transition-all">
+                        Apply for Franchise
+                        <i class="fas fa-arrow-right ml-2"></i>
+                    </button>
+                </div>
+                <div class="bg-gradient-to-br from-purple-600 to-indigo-600 rounded-2xl p-8">
+                    <h3 class="text-2xl font-bold mb-6">Investment Packages</h3>
+                    <div class="space-y-4">
+                        <div class="bg-white/10 backdrop-blur-sm rounded-xl p-4">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-semibold">Basic Package</span>
+                                <span class="text-2xl font-bold">₹50,000</span>
+                            </div>
+                            <p class="text-sm text-gray-200">Single city, 1 workshop per month</p>
+                        </div>
+                        <div class="bg-white/10 backdrop-blur-sm rounded-xl p-4">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-semibold">Growth Package</span>
+                                <span class="text-2xl font-bold">₹1,00,000</span>
+                            </div>
+                            <p class="text-sm text-gray-200">Multi-city, unlimited workshops</p>
+                        </div>
+                        <div class="bg-white/10 backdrop-blur-sm rounded-xl p-4">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="font-semibold">Premium Package</span>
+                                <span class="text-2xl font-bold">₹2,00,000</span>
+                            </div>
+                            <p class="text-sm text-gray-200">State-level rights, priority support</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 bg-gradient-to-br from-purple-600 to-indigo-600 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-code text-white"></i>
+                        </div>
+                        <h3 class="font-bold text-xl text-white">Digital Entrepreneur</h3>
+                    </div>
+                    <p class="text-sm">Empowering the next generation of tech leaders through world-class education.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#packages" class="hover:text-white">Packages</a></li>
+                        <li><a href="#curriculum" class="hover:text-white">Curriculum</a></li>
+                        <li><a href="#mentors" class="hover:text-white">Mentors</a></li>
+                        <li><a href="#testimonials" class="hover:text-white">Success Stories</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-white mb-4">Support</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#faq" class="hover:text-white">FAQ</a></li>
+                        <li><a href="#" class="hover:text-white">Terms & Conditions</a></li>
+                        <li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white">Refund Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-white mb-4">Contact Us</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>Mumbai, Maharashtra</li>
+                        <li><i class="fas fa-phone mr-2"></i>+91 555-12345</li>
+                        <li><i class="fas fa-envelope mr-2"></i>digi.123@gmail.com</li>
+                    </ul>
+                    <div class="flex gap-4 mt-4">
+                        <a href="#" class="text-2xl hover:text-white"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-2xl hover:text-white"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-2xl hover:text-white"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="text-2xl hover:text-white"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-sm">
+                <p>&copy; 2026 Digital Entrepreneur. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function scrollToRegister() {
+            document.getElementById('register').scrollIntoView({ behavior: 'smooth' });
+        }
+        
+        function selectPackage(packageName) {
+            alert(`Great choice! You selected the ${packageName} package. Redirecting to registration...`);
+            window.open('https://creatorapp.zohopublic.in/s13723936/event-registration/form-perma/Student_Intern_Registration_Form/xTHaSKuH0z7guwNtOJk7AnT76GqVsvyE9rONwSZvdrsjXNHwm4aKp8HntwJGPYXa90yC4E7YFFwVb2YkpU1mAJydXQa5HDraz4pE', '_blank');
+        }
+        
+        // Add scroll effect to navbar
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('.sticky-nav');
+            if (window.scrollY > 50) {
+                nav.style.boxShadow = '0 4px 20px rgba(0,0,0,0.1)';
+            } else {
+                nav.style.boxShadow = '0 1px 3px rgba(0,0,0,0.1)';
+            }
+        });
+    </script>
+</body>
+</html>-right text-purple-600 mr-2"></i>Introduction to Web Technologies</li>
+                        <li><i class="fas fa-chevron-right text-purple-600 mr-2"></i>HTML5 & CSS3 Fundamentals</li>
+                        <li><i class="fas fa-chevron-right text-purple-600 mr-2"></i>Responsive Design Basics</li>
+                        <li><i class="fas fa-chevron-right text-purple-600 mr-2"></i>Project: Build Your Portfolio Site</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-8 shadow-lg">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 bg-indigo-100 rounded-full flex items-center justify-center">
+                            <span class="font-bold text-indigo-600">02</span>
+                        </div>
+                        <h3 class="text-2xl font-bold">Intermediate Week</h3>
+                    </div>
+                    <ul class="space-y-3 text-gray-600">
+                        <li><i class="fas fa-chevron-right text-indigo-600 mr-2"></i>JavaScript Essentials</li>
+                        <li><i class="fas fa-chevron-right text-indigo-600 mr-2"></i>DOM Manipulation & Events</li>
+                        <li><i class="fas fa-chevron-right text-indigo-600 mr-2"></i>API Integration Basics</li>
+                        <li><i class="fas fa-chevron-right text-indigo-600 mr-2"></i>Project: Interactive Web App</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-8 shadow-lg">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-12 h-12 bg-pink-100 rounded-full flex items-center justify-center">
+                            <span class="font-bold text-pink-600">03</span>
+                        </div>
+                        <h3 class="text-2xl font-bold">Advanced Week</h3>
+                    </div>
+                    <ul class="space-y-3 text-gray-600">
+                        <li><i class="fas fa-chevron
